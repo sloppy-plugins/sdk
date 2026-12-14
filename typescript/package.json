@@ -45,7 +45,7 @@
     "reflect-metadata": "0.2.2",
     "@peculiar/asn1-schema": "3.1.0"
   },
-  "author": "Marat Abdullin <ma@xrlt.net>",
+  "author": "Marat Abdullin <sloppy@xslc.org>",
   "bin": {
     "sloppy-plugin-setup": "./plugin-setup.mjs",
     "sloppy-catalogue": "./catalogue.mjs"
